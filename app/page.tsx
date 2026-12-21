@@ -1,40 +1,41 @@
-import Reel from "./reel";
+import { contact } from "./contact";
 import ConsoleNote from "./console-note";
 
 export default function Home() {
   return (
     <div className="page">
-      <header className="top">
-        <b>The Vivek Interface</b>
-        <span>Side A · 60 min</span>
+      <header className="brand">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src="/tvi-mark.svg" width={64} height={64} alt="" className="brand-mark" />
+        <span className="brand-name">
+          THE
+          <br />
+          VIVEK
+          <br />
+          INTERFACE
+        </span>
       </header>
 
-      <main className="main">
-        <div className="deck" aria-hidden="true">
-          <Reel />
-          <div className="tape" />
-          <Reel />
-        </div>
-
-        <h1>
-          Side A is <span>rewinding.</span>
+      <main className="hero">
+        <h1 className="headline">
+          <span className="line">I design interfaces </span>
+          <span className="line">that feels simple </span>
+          <span className="line">even when they’re not.</span>
         </h1>
 
-        <p className="sub">
-          I&rsquo;m Vivek, a designer in Riyadh who <b>audits, plans, designs and builds</b> the
-          front end too. The full site is being recorded right now. Come back when the tape clicks.
-        </p>
-
-        <p className="ml" lang="ml">
-          വരി മറന്നപ്പോ നീ കൂടെപ്പാടിയ പാട്ടുകൾ
-          <small>The songs you sang along to when I forgot the lines.</small>
-        </p>
+        <nav className="links" aria-label="Contact">
+          {contact.map(({ label, href }) =>
+            href ? (
+              <a key={label} href={href} target={href.startsWith("http") ? "_blank" : undefined}
+                rel={href.startsWith("http") ? "noopener noreferrer" : undefined}>
+                {label}
+              </a>
+            ) : (
+              <span key={label}>{label}</span>
+            )
+          )}
+        </nav>
       </main>
-
-      <footer className="foot">
-        <span>Normal bias · High fidelity · Low patience for bad UX</span>
-        <span>© 2026 Vivek V</span>
-      </footer>
 
       <ConsoleNote />
     </div>

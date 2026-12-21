@@ -4,11 +4,11 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "The Vivek Interface",
   description:
-    "Portfolio of Vivek V, a designer who audits, plans, designs and builds front ends. Side A is rewinding.",
+    "Vivek V designs interfaces that feel simple, even when they're not. Designer and front-end builder in Riyadh.",
   metadataBase: new URL("https://thevivekinterface.com"),
   openGraph: {
     title: "The Vivek Interface",
-    description: "Side A is rewinding. The full site is on its way.",
+    description: "I design interfaces that feel simple, even when they're not.",
     url: "https://thevivekinterface.com",
     siteName: "The Vivek Interface",
     type: "website",
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#E3E7EA",
+  themeColor: "#F44B44",
   viewportFit: "cover",
 };
 
@@ -28,7 +28,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
         <link
           rel="stylesheet"
-          href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=Manjari:wght@400;700&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@400&family=Google+Sans+Code:wght@400;600&display=swap"
         />
       </head>
       <body>{children}</body>
