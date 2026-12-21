@@ -19,7 +19,7 @@ export default function Home() {
       <main className="hero">
         <h1 className="headline">
           <span className="line">I design interfaces </span>
-          <span className="line">that feels simple </span>
+          <span className="line">that feel simple </span>
           <span className="line">even when they’re not.</span>
         </h1>
 
