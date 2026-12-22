@@ -26,7 +26,7 @@ export default function Home() {
         <nav className="links" aria-label="Contact">
           {contact.map(({ label, href }) =>
             href ? (
-              <a key={label} href={href} target={href.startsWith("http") ? "_blank" : undefined}
+              <a key={label} href={href} data-umami-event={`Contact: ${label}`} target={href.startsWith("http") ? "_blank" : undefined}
                 rel={href.startsWith("http") ? "noopener noreferrer" : undefined}>
                 {label}
               </a>
